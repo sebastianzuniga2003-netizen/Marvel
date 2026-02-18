@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Avengers: Doomsday - Teaser</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="icon" type="image/png" href="MARVEL.webp">
+    <style>
+        .doomsday-container {
+            height: 100vh;
+            width: 100%;
+            background-image: url('Avengers Doomsday.jpeg');
+            background-size: cover;
+            background-position: center;
+            position: relative;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            flex-direction: column;
+        }
+
+        .doomsday-overlay {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(rgba(0, 0, 0, 0.5), #151515);
+            /* Gradient overlay */
+            z-index: 1;
+        }
+
+        .video-wrapper {
+            z-index: 10;
+            width: 60%;
+            max-width: 700px;
+            box-shadow: 0 20px 50px rgba(0, 0, 0, 0.8);
+            border-radius: 12px;
+            overflow: hidden;
+            border: 2px solid #2ecc71;
+            /* Green border */
+            position: relative;
+        }
+
+        video {
+            width: 100%;
+            display: block;
+        }
+
+        .back-btn {
+            z-index: 20;
+            position: absolute;
+            top: 2rem;
+            left: 2rem;
+            background: rgba(0, 0, 0, 0.6);
+            padding: 0.8rem 1.5rem;
+            border-radius: 50px;
+            color: white;
+            font-weight: bold;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            transition: background 0.3s;
+            border: 1px solid rgba(255, 255, 255, 0.2);
+        }
+
+        .back-btn:hover {
+            background: #2ecc71;
+            /* Green hover */
+        }
+
+        .copyright {
+            margin-top: 1rem;
+            color: rgba(255, 255, 255, 0.7);
+            font-size: 0.9rem;
+            z-index: 10;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        .doom-logo {
+            width: 350px;
+            max-width: 80%;
+            margin-bottom: 0px;
+            /* Slight separation */
+            z-index: 20;
+            /* Ensure it stays on top of video border if overlapping */
+            filter: drop-shadow(0 0 10px rgba(46, 204, 113, 0.5));
+            position: relative;
+        }
+    </style>
+</head>
+
+<body>
+
+    <a href="index.html" class="back-btn">
+        <span>&#8592;</span> Volver
+    </a>
+
+    <div class="doomsday-container">
+        <div class="doomsday-overlay"></div>
+
+        <img src="doom png.png" alt="Dr. Doom" class="doom-logo">
+
+        <div class="video-wrapper">
+            <!-- Video with poster as requested -->
+            <video controls poster="Portada teaser.jpeg">
+                <source src="Teaser.mp4" type="video/mp4">
+                Tu navegador no soporta el elemento de video.
+            </video>
+        </div>
+
+        <p class="copyright">&copy; 2026 Marvel Studios</p>
+    </div>
+
+</body>
+
+</html>
